@@ -1,0 +1,13 @@
+{
+  "name": "file-logger",
+  "version": "1.0.0",
+  "description": "File Logger Module",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
